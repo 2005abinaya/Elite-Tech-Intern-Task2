@@ -16,6 +16,13 @@ A sophisticated Java application that fetches real-time weather data from OpenWe
 - Unicode emojis for enhanced UI
 
  📸 Demo Output
+ 🌤 WEATHER REPORT - CHENNAI
+============================
+📍 City: Chennai, IN
+🌡 Temperature: 32°C
+💧 Humidity: 70%
+🌬 Wind Speed: 15 km/h
+📝 Conditions: Partly Cloudy
 
  ## 🛠 Usage
 java
